@@ -32,3 +32,7 @@ doesn't matter what you name the file itself).
 Note: each of the functions below is made runnable by adding the statement
 pass.  This is a do-nothing statement.  You should replace it with your code,
 but its present doesn't affect how your code runs. 
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
